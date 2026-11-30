@@ -4,7 +4,7 @@
   <b>IT Infrastructure Engineer & System Administrator</b> based in Cairo, Egypt 🇪🇬
 </p>
 
-I have a proven record of architecting, securing, and automating enterprise environments across the manufacturing and education sectors, specializing in robust networking, virtualization, and multi-WAN high availability[cite: 3].
+I have a proven record of architecting, securing, and automating enterprise environments across the manufacturing and education sectors, specializing in robust networking, virtualization, and multi-WAN high availability.
 
 ---
 
