@@ -41,7 +41,7 @@ I have a proven record of architecting, securing, and automating enterprise envi
 * **Enterprise Network Gateway & Captive Portal:** Designed and deployed a pfSense gateway with Kea DHCP, DNS Resolver, and a FreeRADIUS-secured Captive Portal with automated SSL (ACME).
 * **Hybrid Cloud Sync Pipeline:** Engineered an automated file synchronization solution using Rclone and PowerShell bridging Google Drive with local servers, eliminating manual USB transfers.
 * **Mass OS Provisioning System:** Established a Clonezilla PXE Boot Server for rapid network-based imaging, deploying 30+ workstations in under 3 hours.
-* **Parent Attendance System (Full-Stack Web App):** Built a live school management platform featuring an interactive dashboard, QR/barcode scanner, data analytics, and CSV bulk import via a REST API[cite: 4].
+* **Parent Attendance System (Full-Stack Web App):** Built a live school management platform featuring an interactive dashboard, QR/barcode scanner, data analytics, and CSV bulk import via a REST API.
 
 ---
 
